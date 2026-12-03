@@ -1,4 +1,4 @@
-// Copyright 2024 sdk66 (@sdk66)
+// Copyright 2024 Epomaker (@Epomaker)
 // SPDX-License-Identifier: GPL-2.0-or-later
 
 #ifdef ENABLE_RGB_MATRIX_RGBR_PLAY
